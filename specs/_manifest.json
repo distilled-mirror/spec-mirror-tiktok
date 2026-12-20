@@ -1,0 +1,275 @@
+{
+  "source": "https://developers.tiktok.com/docs/en",
+  "pages": [
+    {
+      "section": "commercial-content",
+      "slug": "commercial-content-api-get-ad-details",
+      "file": "commercial-content/commercial-content-api-get-ad-details.json",
+      "title": "Get Ad Details"
+    },
+    {
+      "section": "commercial-content",
+      "slug": "commercial-content-api-get-ad-report",
+      "file": "commercial-content/commercial-content-api-get-ad-report.json",
+      "title": "Get Ad Report"
+    },
+    {
+      "section": "commercial-content",
+      "slug": "commercial-content-api-query-ads",
+      "file": "commercial-content/commercial-content-api-query-ads.json",
+      "title": "Query Ads"
+    },
+    {
+      "section": "commercial-content",
+      "slug": "commercial-content-api-query-advertisers",
+      "file": "commercial-content/commercial-content-api-query-advertisers.json",
+      "title": "Query Advertisers"
+    },
+    {
+      "section": "commercial-content",
+      "slug": "commercial-content-api-query-commercial-content",
+      "file": "commercial-content/commercial-content-api-query-commercial-content.json",
+      "title": "Query Commercial Content"
+    },
+    {
+      "section": "commercial-content",
+      "slug": "commercial-content-api-supported-countries",
+      "file": "commercial-content/commercial-content-api-supported-countries.json",
+      "title": "Supported Countries"
+    },
+    {
+      "section": "content-posting",
+      "slug": "content-posting-api-media-requirements",
+      "file": "content-posting/content-posting-api-media-requirements.json",
+      "title": "Content Posting API Media Requirements"
+    },
+    {
+      "section": "content-posting",
+      "slug": "content-posting-api-reference-cancel-url-pull",
+      "file": "content-posting/content-posting-api-reference-cancel-url-pull.json",
+      "title": "Cancel a Pull from URL Task"
+    },
+    {
+      "section": "content-posting",
+      "slug": "content-posting-api-reference-direct-post",
+      "file": "content-posting/content-posting-api-reference-direct-post.json",
+      "title": "Post a Video Directly"
+    },
+    {
+      "section": "content-posting",
+      "slug": "content-posting-api-reference-get-popular-tracks",
+      "file": "content-posting/content-posting-api-reference-get-popular-tracks.json",
+      "title": "Get Popular Tracks from Commercial Music Library"
+    },
+    {
+      "section": "content-posting",
+      "slug": "content-posting-api-reference-get-video-status",
+      "file": "content-posting/content-posting-api-reference-get-video-status.json",
+      "title": "Get Post Status"
+    },
+    {
+      "section": "content-posting",
+      "slug": "content-posting-api-reference-photo-post",
+      "file": "content-posting/content-posting-api-reference-photo-post.json",
+      "title": "Post or Upload Photos"
+    },
+    {
+      "section": "content-posting",
+      "slug": "content-posting-api-reference-query-creator-info",
+      "file": "content-posting/content-posting-api-reference-query-creator-info.json",
+      "title": "Query Creator Info"
+    },
+    {
+      "section": "content-posting",
+      "slug": "content-posting-api-reference-send-video-file",
+      "file": "content-posting/content-posting-api-reference-send-video-file.json",
+      "title": "Send a Video File to TikTok"
+    },
+    {
+      "section": "content-posting",
+      "slug": "content-posting-api-reference-upload-video",
+      "file": "content-posting/content-posting-api-reference-upload-video.json",
+      "title": "Upload a Video as a Draft"
+    },
+    {
+      "section": "data-portability",
+      "slug": "data-portability-api-add-data-request",
+      "file": "data-portability/data-portability-api-add-data-request.json",
+      "title": "Add Data Request"
+    },
+    {
+      "section": "data-portability",
+      "slug": "data-portability-api-cancel-data-request",
+      "file": "data-portability/data-portability-api-cancel-data-request.json",
+      "title": "Cancel Data Request"
+    },
+    {
+      "section": "data-portability",
+      "slug": "data-portability-api-check-status-of-data-request",
+      "file": "data-portability/data-portability-api-check-status-of-data-request.json",
+      "title": "Check Status of Data Request"
+    },
+    {
+      "section": "data-portability",
+      "slug": "data-portability-api-download",
+      "file": "data-portability/data-portability-api-download.json",
+      "title": "Download"
+    },
+    {
+      "section": "data-portability",
+      "slug": "data-portability-data-types",
+      "file": "data-portability/data-portability-data-types.json",
+      "title": "Data Types"
+    },
+    {
+      "section": "display",
+      "slug": "tiktok-api-v2-get-user-info",
+      "file": "display/tiktok-api-v2-get-user-info.json",
+      "title": "Get User Info"
+    },
+    {
+      "section": "display",
+      "slug": "tiktok-api-v2-video-list",
+      "file": "display/tiktok-api-v2-video-list.json",
+      "title": "List Videos"
+    },
+    {
+      "section": "display",
+      "slug": "tiktok-api-v2-video-object",
+      "file": "display/tiktok-api-v2-video-object.json",
+      "title": "Video Object"
+    },
+    {
+      "section": "display",
+      "slug": "tiktok-api-v2-video-query",
+      "file": "display/tiktok-api-v2-video-query.json",
+      "title": "Query Videos"
+    },
+    {
+      "section": "research",
+      "slug": "batch-compliance-apis",
+      "file": "research/batch-compliance-apis.json",
+      "title": "Batch Compliance APIs"
+    },
+    {
+      "section": "research",
+      "slug": "research-api-specs-query-playlist-info",
+      "file": "research/research-api-specs-query-playlist-info.json",
+      "title": "Query Playlist Info"
+    },
+    {
+      "section": "research",
+      "slug": "research-api-specs-query-tiktok-shop-info",
+      "file": "research/research-api-specs-query-tiktok-shop-info.json",
+      "title": "Query TikTok Shop Info"
+    },
+    {
+      "section": "research",
+      "slug": "research-api-specs-query-tiktok-shop-products",
+      "file": "research/research-api-specs-query-tiktok-shop-products.json",
+      "title": "Query TikTok Shop Products"
+    },
+    {
+      "section": "research",
+      "slug": "research-api-specs-query-tiktok-shop-reviews",
+      "file": "research/research-api-specs-query-tiktok-shop-reviews.json",
+      "title": "Query TikTok Shop Reviews"
+    },
+    {
+      "section": "research",
+      "slug": "research-api-specs-query-user-followers",
+      "file": "research/research-api-specs-query-user-followers.json",
+      "title": "Query User Followers"
+    },
+    {
+      "section": "research",
+      "slug": "research-api-specs-query-user-following",
+      "file": "research/research-api-specs-query-user-following.json",
+      "title": "Query User Following"
+    },
+    {
+      "section": "research",
+      "slug": "research-api-specs-query-user-info",
+      "file": "research/research-api-specs-query-user-info.json",
+      "title": "Query User Info"
+    },
+    {
+      "section": "research",
+      "slug": "research-api-specs-query-user-liked-videos",
+      "file": "research/research-api-specs-query-user-liked-videos.json",
+      "title": "Query User Liked Videos"
+    },
+    {
+      "section": "research",
+      "slug": "research-api-specs-query-user-pinned-videos",
+      "file": "research/research-api-specs-query-user-pinned-videos.json",
+      "title": "Query User Pinned Videos"
+    },
+    {
+      "section": "research",
+      "slug": "research-api-specs-query-user-reposted-videos",
+      "file": "research/research-api-specs-query-user-reposted-videos.json",
+      "title": "Query User Reposted Videos"
+    },
+    {
+      "section": "research",
+      "slug": "research-api-specs-query-video-comments",
+      "file": "research/research-api-specs-query-video-comments.json",
+      "title": "Query Video Comments"
+    },
+    {
+      "section": "research",
+      "slug": "research-api-specs-query-videos",
+      "file": "research/research-api-specs-query-videos.json",
+      "title": "Query Videos"
+    },
+    {
+      "section": "server-api",
+      "slug": "client-access-token-management",
+      "file": "server-api/client-access-token-management.json",
+      "title": "Get a Client Access Token"
+    },
+    {
+      "section": "server-api",
+      "slug": "oauth-error-handling",
+      "file": "server-api/oauth-error-handling.json",
+      "title": "Error Handling"
+    },
+    {
+      "section": "server-api",
+      "slug": "oauth-get-a-user-access-token",
+      "file": "server-api/oauth-get-a-user-access-token.json",
+      "title": "Get a User Access Token"
+    },
+    {
+      "section": "server-api",
+      "slug": "oauth-refresh-a-user-access-token",
+      "file": "server-api/oauth-refresh-a-user-access-token.json",
+      "title": "Refresh a User Access Token"
+    },
+    {
+      "section": "server-api",
+      "slug": "oauth-revoke-a-user-access-token",
+      "file": "server-api/oauth-revoke-a-user-access-token.json",
+      "title": "Revoke a User Access Token"
+    },
+    {
+      "section": "server-api",
+      "slug": "oauth-user-access-token-management",
+      "file": "server-api/oauth-user-access-token-management.json",
+      "title": "Manage OAuth Access Tokens"
+    },
+    {
+      "section": "server-api",
+      "slug": "tiktok-api-v2-error-handling",
+      "file": "server-api/tiktok-api-v2-error-handling.json",
+      "title": "Error Handling"
+    },
+    {
+      "section": "server-api",
+      "slug": "tiktok-api-v2-rate-limit",
+      "file": "server-api/tiktok-api-v2-rate-limit.json",
+      "title": "Rate Limits"
+    }
+  ]
+}
