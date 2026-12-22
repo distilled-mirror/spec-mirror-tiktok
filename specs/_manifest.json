@@ -51,9 +51,27 @@
     },
     {
       "section": "content-posting",
+      "slug": "content-posting-api-reference-check-collab-eligibility",
+      "file": "content-posting/content-posting-api-reference-check-collab-eligibility.json",
+      "title": "Check Collab Eligibility"
+    },
+    {
+      "section": "content-posting",
+      "slug": "content-posting-api-reference-check-invitee-username",
+      "file": "content-posting/content-posting-api-reference-check-invitee-username.json",
+      "title": "Check an Invitee’s Username"
+    },
+    {
+      "section": "content-posting",
       "slug": "content-posting-api-reference-direct-post",
       "file": "content-posting/content-posting-api-reference-direct-post.json",
       "title": "Post a Video Directly"
+    },
+    {
+      "section": "content-posting",
+      "slug": "content-posting-api-reference-get-collab-invitation-status",
+      "file": "content-posting/content-posting-api-reference-get-collab-invitation-status.json",
+      "title": "Get Collab Invitation Status"
     },
     {
       "section": "content-posting",
@@ -69,6 +87,24 @@
     },
     {
       "section": "content-posting",
+      "slug": "content-posting-api-reference-leave-a-collaboration",
+      "file": "content-posting/content-posting-api-reference-leave-a-collaboration.json",
+      "title": "Leave a Collaboration"
+    },
+    {
+      "section": "content-posting",
+      "slug": "content-posting-api-reference-list-collab-posts",
+      "file": "content-posting/content-posting-api-reference-list-collab-posts.json",
+      "title": "List Collab Posts"
+    },
+    {
+      "section": "content-posting",
+      "slug": "content-posting-api-reference-list-pending-collab-invitations",
+      "file": "content-posting/content-posting-api-reference-list-pending-collab-invitations.json",
+      "title": "List Pending Collab Invitations"
+    },
+    {
+      "section": "content-posting",
       "slug": "content-posting-api-reference-photo-post",
       "file": "content-posting/content-posting-api-reference-photo-post.json",
       "title": "Post or Upload Photos"
@@ -78,6 +114,12 @@
       "slug": "content-posting-api-reference-query-creator-info",
       "file": "content-posting/content-posting-api-reference-query-creator-info.json",
       "title": "Query Creator Info"
+    },
+    {
+      "section": "content-posting",
+      "slug": "content-posting-api-reference-respond-to-collab-invitation",
+      "file": "content-posting/content-posting-api-reference-respond-to-collab-invitation.json",
+      "title": "Respond to a Collab Invitation"
     },
     {
       "section": "content-posting",
